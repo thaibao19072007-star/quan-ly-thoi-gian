@@ -1,0 +1,741 @@
+{
+  "format": "timeflow-template-2",
+  "name": "Lịch học và ngoại ngữ cá nhân",
+  "week": {
+    "0": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "08:00",
+        "duration": 90,
+        "title": "Tiếng Nhật — tổng ôn tuần",
+        "category": "Tiếng Nhật",
+        "note": "Ôn bài cũ và tự kiểm tra",
+        "remind": 5
+      },
+      {
+        "time": "10:00",
+        "duration": 45,
+        "title": "Tiếng Anh — tổng ôn tuần",
+        "category": "Tiếng Anh",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "14:00",
+        "duration": 45,
+        "title": "Tiếng Nhật — đọc và nghe",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "15:00",
+        "duration": 30,
+        "title": "Rà soát kế hoạch tuần tới",
+        "category": "Sinh hoạt",
+        "note": "Kiểm tra lịch học mới, điều chỉnh mục tiêu; mở Điểm số kiểm tra mục tiêu B+ cả 6 môn, ưu tiên môn có nguy cơ dưới B+.",
+        "remind": 0
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "1": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "08:00",
+        "duration": 90,
+        "title": "Tiếng Nhật — bài mới",
+        "category": "Tiếng Nhật",
+        "note": "2 phiên 40 phút, nghỉ 10 phút",
+        "remind": 5
+      },
+      {
+        "time": "09:45",
+        "duration": 45,
+        "title": "Tiếng Anh — nền tảng",
+        "category": "Tiếng Anh",
+        "note": "Từ vựng, mẫu câu, nghe và đọc thành tiếng",
+        "remind": 5
+      },
+      {
+        "time": "10:40",
+        "duration": 40,
+        "title": "Ôn Mạng máy tính cơ bản",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "11:20",
+        "duration": 85,
+        "title": "Ăn trưa, nghỉ và di chuyển",
+        "category": "Sinh hoạt",
+        "note": "Điều chỉnh theo quãng đường",
+        "remind": -1
+      },
+      {
+        "time": "12:45",
+        "duration": 195,
+        "title": "Mạng máy tính cơ bản",
+        "category": "Học tập",
+        "note": "Tiết 7–10; đối chiếu giờ trường",
+        "remind": 15
+      },
+      {
+        "time": "16:00",
+        "duration": 45,
+        "title": "Di chuyển, nghỉ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "16:45",
+        "duration": 30,
+        "title": "Tiếng Nhật — ôn từ và nghe",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "19:00",
+        "duration": 45,
+        "title": "Ôn bài / bài tập Mạng máy tính cơ bản",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "20:00",
+        "duration": 75,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "2": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "07:15",
+        "duration": 60,
+        "title": "Tiếng Nhật — bài mới",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "08:15",
+        "duration": 45,
+        "title": "Di chuyển",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "09:00",
+        "duration": 105,
+        "title": "Bóng chuyền",
+        "category": "Học tập",
+        "note": "Tiết 3–4",
+        "remind": 10
+      },
+      {
+        "time": "11:00",
+        "duration": 105,
+        "title": "Ăn trưa, nghỉ, chuẩn bị",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "12:45",
+        "duration": 195,
+        "title": "Kiến trúc máy tính và hợp ngữ",
+        "category": "Học tập",
+        "note": "Tiết 7–10; đối chiếu giờ trường",
+        "remind": 15
+      },
+      {
+        "time": "16:00",
+        "duration": 45,
+        "title": "Di chuyển, nghỉ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "16:45",
+        "duration": 45,
+        "title": "Tiếng Nhật — luyện nghe và ngữ pháp",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "19:00",
+        "duration": 30,
+        "title": "Tiếng Anh — nền tảng",
+        "category": "Tiếng Anh",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "19:45",
+        "duration": 45,
+        "title": "Ôn kiến trúc máy tính",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "20:30",
+        "duration": 60,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "3": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "08:00",
+        "duration": 90,
+        "title": "Tiếng Nhật — bài mới",
+        "category": "Tiếng Nhật",
+        "note": "2 phiên 40 phút, nghỉ 10 phút",
+        "remind": 5
+      },
+      {
+        "time": "09:45",
+        "duration": 45,
+        "title": "Tiếng Anh — nền tảng",
+        "category": "Tiếng Anh",
+        "note": "Từ vựng, mẫu câu, nghe và đọc thành tiếng",
+        "remind": 5
+      },
+      {
+        "time": "10:40",
+        "duration": 40,
+        "title": "Ôn Lập trình Python",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "11:20",
+        "duration": 85,
+        "title": "Ăn trưa, nghỉ và di chuyển",
+        "category": "Sinh hoạt",
+        "note": "Điều chỉnh theo quãng đường",
+        "remind": -1
+      },
+      {
+        "time": "12:45",
+        "duration": 195,
+        "title": "Lập trình Python",
+        "category": "Học tập",
+        "note": "Tiết 7–10; đối chiếu giờ trường",
+        "remind": 15
+      },
+      {
+        "time": "16:00",
+        "duration": 45,
+        "title": "Di chuyển, nghỉ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "16:45",
+        "duration": 30,
+        "title": "Tiếng Nhật — ôn từ và nghe",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "19:00",
+        "duration": 45,
+        "title": "Ôn bài / bài tập Lập trình Python",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "20:00",
+        "duration": 75,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "4": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "07:00",
+        "duration": 30,
+        "title": "Di chuyển",
+        "category": "Sinh hoạt",
+        "note": "Tăng thời gian nếu cần, dịch giờ ngủ sớm tương ứng",
+        "remind": -1
+      },
+      {
+        "time": "07:30",
+        "duration": 90,
+        "title": "Bóng chuyền",
+        "category": "Học tập",
+        "note": "Tiết 1–2",
+        "remind": 10
+      },
+      {
+        "time": "09:30",
+        "duration": 75,
+        "title": "Tiếng Nhật — bài mới",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "11:00",
+        "duration": 105,
+        "title": "Ăn trưa, nghỉ, chuẩn bị",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "12:45",
+        "duration": 195,
+        "title": "Kiến trúc máy tính và hợp ngữ",
+        "category": "Học tập",
+        "note": "Tiết 7–10; đối chiếu giờ trường",
+        "remind": 15
+      },
+      {
+        "time": "16:00",
+        "duration": 45,
+        "title": "Di chuyển, nghỉ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "16:45",
+        "duration": 45,
+        "title": "Tiếng Nhật — luyện nghe và ngữ pháp",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "19:00",
+        "duration": 30,
+        "title": "Tiếng Anh — nền tảng",
+        "category": "Tiếng Anh",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "19:45",
+        "duration": 45,
+        "title": "Ôn kiến trúc máy tính",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "20:30",
+        "duration": 60,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "5": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "07:00",
+        "duration": 30,
+        "title": "Di chuyển",
+        "category": "Sinh hoạt",
+        "note": "Điều chỉnh nếu cần",
+        "remind": -1
+      },
+      {
+        "time": "07:30",
+        "duration": 195,
+        "title": "Mạng máy tính cơ bản",
+        "category": "Học tập",
+        "note": "Tiết 1–4",
+        "remind": 15
+      },
+      {
+        "time": "10:45",
+        "duration": 135,
+        "title": "Ăn trưa, nghỉ, chuẩn bị",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "13:00",
+        "duration": 90,
+        "title": "Cơ sở văn hóa Việt Nam",
+        "category": "Học tập",
+        "note": "Khung giờ đề xuất, chưa xác nhận; sửa theo lịch thật",
+        "remind": 10
+      },
+      {
+        "time": "15:00",
+        "duration": 90,
+        "title": "Kinh tế chính trị Mác–Lênin",
+        "category": "Học tập",
+        "note": "Khung giờ đề xuất, chưa xác nhận; sửa theo lịch thật",
+        "remind": 10
+      },
+      {
+        "time": "16:30",
+        "duration": 60,
+        "title": "Nghỉ và di chuyển",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "19:00",
+        "duration": 30,
+        "title": "Tiếng Nhật — ôn nhẹ",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "19:45",
+        "duration": 20,
+        "title": "Tiếng Anh — nghe ngắn",
+        "category": "Tiếng Anh",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "20:05",
+        "duration": 85,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ],
+    "6": [
+      {
+        "time": "06:30",
+        "duration": 30,
+        "title": "Thức dậy, vệ sinh, ăn sáng",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "08:00",
+        "duration": 90,
+        "title": "Tiếng Nhật — bài mới",
+        "category": "Tiếng Nhật",
+        "note": "2 phiên 40 phút, nghỉ 10 phút",
+        "remind": 5
+      },
+      {
+        "time": "09:45",
+        "duration": 45,
+        "title": "Tiếng Anh — nền tảng",
+        "category": "Tiếng Anh",
+        "note": "Từ vựng, mẫu câu, nghe và đọc thành tiếng",
+        "remind": 5
+      },
+      {
+        "time": "10:40",
+        "duration": 40,
+        "title": "Ôn Lập trình Python",
+        "category": "Học tập",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "11:20",
+        "duration": 85,
+        "title": "Ăn trưa, nghỉ và di chuyển",
+        "category": "Sinh hoạt",
+        "note": "Điều chỉnh theo quãng đường",
+        "remind": -1
+      },
+      {
+        "time": "12:45",
+        "duration": 195,
+        "title": "Lập trình Python",
+        "category": "Học tập",
+        "note": "Tiết 7–10; đối chiếu giờ trường",
+        "remind": 15
+      },
+      {
+        "time": "16:00",
+        "duration": 45,
+        "title": "Di chuyển, nghỉ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "16:45",
+        "duration": 30,
+        "title": "Tiếng Nhật — ôn từ và nghe",
+        "category": "Tiếng Nhật",
+        "note": "",
+        "remind": 5
+      },
+      {
+        "time": "17:30",
+        "duration": 90,
+        "title": "Ăn tối, sinh hoạt",
+        "category": "Sinh hoạt",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "20:00",
+        "duration": 75,
+        "title": "Thời gian tự do",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": -1
+      },
+      {
+        "time": "21:30",
+        "duration": 30,
+        "title": "Thư giãn, chuẩn bị ngủ",
+        "category": "Nghỉ ngơi",
+        "note": "",
+        "remind": 0
+      },
+      {
+        "time": "22:00",
+        "duration": 510,
+        "title": "Ngủ đủ 8,5 tiếng",
+        "category": "Nghỉ ngơi",
+        "note": "22:00–06:30 hôm sau",
+        "remind": -1
+      }
+    ]
+  },
+  "roadmap": [
+    [
+      "12/2026–02/2027",
+      "N5 nền tảng",
+      "Kana, Minna no Nihongo sơ cấp, từ vựng, kanji cơ bản, nghe câu ngắn.",
+      "Âm và chữ, câu đơn, be, hiện tại đơn, từ vựng sinh hoạt."
+    ],
+    [
+      "03–05/2027",
+      "N4",
+      "Hoàn thiện N5, học tiếp sơ cấp, đọc và nghe hội thoại.",
+      "Câu hỏi, quá khứ, tương lai, đọc đoạn ngắn, nói theo mẫu."
+    ],
+    [
+      "06–07/2027",
+      "Đánh giá mốc tháng 7",
+      "Làm đề N4/N3 đúng giờ. Chỉ chọn N3 tháng 7 nếu đủ năng lực và đã đăng ký đúng hạn.",
+      "Luyện nghe, đọc đoạn ngắn, giao tiếp cơ bản."
+    ],
+    [
+      "08–10/2027",
+      "N3 trọng tâm",
+      "Ngữ pháp, từ vựng, kanji theo ngữ cảnh, đọc đoạn dài hơn, nghe hằng tuần.",
+      "Tiếng Anh giao tiếp, đọc tài liệu CNTT đơn giản."
+    ],
+    [
+      "11–12/2027",
+      "N3 mục tiêu chính",
+      "Luyện đề đầy đủ, phân tích lỗi, ôn điểm yếu, kiểm tra ngày thi chính thức.",
+      "Củng cố nghe, nói, đọc, viết."
+    ]
+  ],
+  "notice": "Giờ học theo khung HCMUTE 2025–2026, cần đối chiếu năm hiện tại. Hai môn thứ 6 chỉ là giờ đề xuất. Tạo lịch từng tuần hoặc 4 tuần, cập nhật khi trường đổi thời khóa biểu. Mốc JLPT 2027 chưa xác nhận ngày thi. Mục tiêu B+ trở lên cho cả 6 môn. Rà soát điểm và tiến độ vào Chủ nhật."
+}
